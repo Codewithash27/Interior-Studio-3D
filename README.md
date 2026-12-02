@@ -1,6 +1,42 @@
 # Interior 3D Studio
 
-Designers upload drawings and get a 3D design back. See `PRD.md` for scope.
+**Upload a room drawing, press Start, and get a 3D model of the room in about a minute.**
+Turn it in the browser, look from above, switch colours or furniture off, and download the GLB, FBX,
+.blend and pictures.
+
+<p align="center">
+  <img src="docs/images/turning-3d.gif" alt="A living and dining room built in 3D from a drawing, turning in the web viewer" width="640">
+</p>
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Login page with a turning 3D house](docs/images/login.png) | ![Projects page with a picture of each 3D design](docs/images/projects.png) |
+| **Login**: a small 3D house turns next to the form | **Projects**: every design with its picture and status |
+| ![Upload page with drawing, PDFs and furniture list](docs/images/upload.png) | ![Result page with the 3D view and renders](docs/images/result.png) |
+| **Upload**: drawing (DXF), design PDFs, reference pictures, furniture list | **Result**: 3D view, renders, documents, download all |
+| ![Kitchen with wood grain, steel and tiles](docs/images/result-kitchen.png) | ![The same room in plain grey](docs/images/result-grey.png) |
+| **Real materials**: wood grain, fabric, tiles, steel, glass | **Colours off**: a plain grey model, like a clay render |
+| ![3D view in full screen](docs/images/fullscreen.png) | <img src="docs/images/phone.png" alt="Result page on a phone" width="260"> |
+| **Full screen** 3D view (Esc to leave) | **Works on phones** too |
+
+## What it does
+
+- **Automatic 3D build**: the drawing (DXF) and an optional furniture list (Excel/CSV) are read into a room
+  description, and the 3D model is built in the background. Builds run one at a time with a time limit.
+- **Reads real drawings**: rooms drawn as closed outlines or as wall lines, L-shaped rooms, doors (arcs or
+  blocks), windows, and furniture from labels or blocks. Chairs and stools turn towards their table.
+- **Furniture library**: about 30 types (sofa, bed, wardrobe, kitchen counter, island, fridge, hob, WC,
+  shower, bathtub, desk, bookshelf, TV unit, rug, plants, lamps and more).
+- **Real materials**: values from physicallybased.info and textures from ambientCG (both CC0).
+- **3D viewer**: 3D, top and drawing views; colours and furniture on/off; full screen.
+- **Downloads**: GLB, FBX, .blend, 7 renders, or everything as one zip.
+- **Admin**: watch every job, see the build log, rebuild, or replace results by hand.
+- **Safe by design**: hashed passwords, upload checks (type and size), each designer sees only their own
+  projects, and the 3D build only ever reads the generated room description, never a user file.
+
+See `PRD.md` for scope.
 After **Start**, the server builds the 3D design by itself (drawing + optional furniture list ->
 `room.json` -> 3D build in the background) and shows it on the result page. Plan: `docs/PHASE8_PLAN.md`.
 
