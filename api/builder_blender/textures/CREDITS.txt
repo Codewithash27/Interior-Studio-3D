@@ -1,0 +1,15 @@
+Surface textures used by the 3D build.
+
+Source: ambientCG (https://ambientcg.com), licence CC0 1.0 (public domain, free for commercial use).
+  wood_floor_*  WoodFloor051
+  wood_*        Wood049
+  fabric_*      Fabric030
+  tiles_*       Tiles074
+
+Each set was cut down to two 512 x 512 JPG pictures:
+  *_detail.jpg  grey version of the colour picture (average sRGB 217). The build multiplies it with the
+                item's own colour, so a colour from the drawing or furniture list is kept.
+                Tiles also got softer contrast and thin grout lines.
+  *_normal.jpg  the NormalGL picture (surface relief).
+
+Material values for metals, glass, porcelain and marble come from physicallybased.info (CC0).

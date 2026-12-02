@@ -1,0 +1,20 @@
+.env
+web/.env.local
+*.db
+storage/
+api/.venv/
+__pycache__/
+.pytest_cache/
+web/node_modules/
+web/.next/
+*.local.md
+web/.next-build/
+samples/dummy_outputs/
+*_Test_Pack.zip
+test_packs/
+
+# local test copies and tool settings
+input/
+New folder/
+.claude/
+*.log
